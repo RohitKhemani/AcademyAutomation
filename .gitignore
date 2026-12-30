@@ -1,0 +1,45 @@
+# Maven build output
+target/
+
+# Eclipse IDE files
+.metadata/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Java compiled files
+*.class
+
+# Log files
+*.log
+logs/
+
+# Cucumber reports
+cucumber-reports/
+test-output/
+reports/
+
+# Selenium screenshots
+screenshots/
+test-screenshots/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# VS Code files
+.vscode/
+
+# Environment and sensitive files
+.env
+.env.*
